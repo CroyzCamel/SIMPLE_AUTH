@@ -1,0 +1,117 @@
+
+.navbar-auth {
+    background-color: var(--color-bg-dark); 
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.nav-logo {
+    color: white;
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.user-greeting {
+    color: var(--color-success); 
+    font-weight: 600;
+}
+
+
+.nav-btn-dashboard {
+    color: var(--color-primary);
+    background-color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.login-btn {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.logout-btn {
+    background-color: var(--color-danger);
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+
+.login-btn:hover {
+    background-color: var(--color-secondary);
+}
+
+.logout-btn:hover {
+    background-color: #c81d3d;
+}
+
+
+.login-container, .dashboard-container {
+    text-align: center;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 350px;
+    margin: 40px auto;
+    padding: 30px;
+    background: var(--color-card-bg, white);
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--color-text-light);
+}
+
+.login-form input {
+    padding: 12px;
+    border: 1px solid var(--color-text-light);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.login-form button[type="submit"] {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.login-form button[type="submit"]:hover {
+    background-color: var(--color-secondary);
+}
+
+.dashboard-message {
+    padding: 40px;
+    background: white;
+    border-left: 5px solid var(--color-success);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    text-align: left;
+}
